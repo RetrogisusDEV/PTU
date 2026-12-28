@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: PalaTankUtility
+## Notes: Matriz rectangular de amenaza, alertas y utilidad para tanque
+## Author: Retro
+## Version: 0.5
+## SavedVariables: PalaTankUtilityDB
+
+PalaTankUtility.lua
